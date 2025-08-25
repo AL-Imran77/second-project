@@ -1,0 +1,42 @@
+.container1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    padding: 5px;
+    background-color: rgb(126, 83, 2);
+}
+img{
+    width: 500px;
+    height: 500px;
+    margin: 0;
+}
+button{
+    background-color: rgb(7, 73, 7);
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+    border: 0;
+    border-color: none;
+
+}
+fieldset{
+    padding: 5px;
+    margin: 0;
+    border: 0;
+}
+body{
+    margin: o;
+    padding: 0;
+}
+header{
+    color: white;
+    background-color: rgb(46, 27, 1);
+    margin: 0;
+    padding: 5px;
+    text-align: center;
+    height: 70px;
+}
+.main-container{
+    align-items: center;
+}
